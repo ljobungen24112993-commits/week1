@@ -1,0 +1,13 @@
+{
+  "name": "notices-cli",
+  "version": "1.0.0",
+  "description": "A simple notices CLI and HTTP server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
